@@ -1,1 +1,1 @@
-Welcome to the discreto wiki!
+C'est parti mon wiki !
